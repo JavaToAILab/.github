@@ -23,8 +23,8 @@ No beginner tutorials or hype. Just working code, production gotchas, and an hon
 
 ## Stack
 
-- Java 21, Maven; Spring Boot 3 from the real-time article onward
-- Spring AI and LangChain4j
+- Java 21, Maven; Spring Boot 4 from the real-time article onward
+- Spring AI at the edges ([ADR 0001](https://github.com/JavaToAILab/incident-pilot/blob/main/docs/adr/0001-ai-framework.md)); LangChain4j evaluated in Article 8
 - Kafka, PostgreSQL + pgvector
 - Ollama for local models by default; hosted models through configuration
 
@@ -41,6 +41,7 @@ Everything runs locally with no API keys required.
 | 5 | [Tokens and Context Windows as Capacity Planning](https://medium.com/@abhinav.neo/tokens-and-context-windows-as-capacity-planning-1626d8652014) | [`incident-pilot@article-05`](https://github.com/JavaToAILab/incident-pilot/tree/article-05) | Published |
 | 6 | [Prompts Are API Contracts](https://medium.com/@abhinav.neo/prompts-are-api-contracts-2af2b2e8a944) | [`incident-pilot@article-06`](https://github.com/JavaToAILab/incident-pilot/tree/article-06) | Published |
 | 7 | [Structured Output With Java Records](https://medium.com/@abhinav.neo/structured-output-with-java-records-36e4d02a2c51) | [`incident-pilot@article-07`](https://github.com/JavaToAILab/incident-pilot/tree/article-07) | Published |
+| 8 | [Spring AI vs LangChain4j: Choosing IncidentPilot's Framework](https://medium.com/@abhinav.neo/spring-ai-vs-langchain4j-choosing-incidentpilots-framework-c477c928609d) | [`incident-pilot@article-08`](https://github.com/JavaToAILab/incident-pilot/tree/article-08) | Published |
 
 This table is updated as each article goes live.
 
