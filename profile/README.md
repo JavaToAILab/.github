@@ -42,6 +42,7 @@ Everything runs locally with no API keys required.
 | 6 | [Prompts Are API Contracts](https://medium.com/@abhinav.neo/prompts-are-api-contracts-2af2b2e8a944) | [`incident-pilot@article-06`](https://github.com/JavaToAILab/incident-pilot/tree/article-06) | Published |
 | 7 | [Structured Output With Java Records](https://medium.com/@abhinav.neo/structured-output-with-java-records-36e4d02a2c51) | [`incident-pilot@article-07`](https://github.com/JavaToAILab/incident-pilot/tree/article-07) | Published |
 | 8 | [Spring AI vs LangChain4j: Choosing IncidentPilot's Framework](https://medium.com/@abhinav.neo/spring-ai-vs-langchain4j-choosing-incidentpilots-framework-c477c928609d) | [`incident-pilot@article-08`](https://github.com/JavaToAILab/incident-pilot/tree/article-08) | Published |
+| 9 | [Real Time: Streaming Alerts In and Answers Out](https://medium.com/@abhinav.neo/real-time-streaming-alerts-in-and-answers-out-f553ae3f0d83) | [`incident-pilot@article-09`](https://github.com/JavaToAILab/incident-pilot/tree/article-09) | Published |
 
 This table is updated as each article goes live.
 
