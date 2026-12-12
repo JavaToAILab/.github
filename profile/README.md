@@ -44,6 +44,7 @@ Everything runs locally with no API keys required.
 | 8 | [Spring AI vs LangChain4j: Choosing IncidentPilot's Framework](https://medium.com/@abhinav.neo/spring-ai-vs-langchain4j-choosing-incidentpilots-framework-c477c928609d) | [`incident-pilot@article-08`](https://github.com/JavaToAILab/incident-pilot/tree/article-08) | Published |
 | 9 | [Real Time: Streaming Alerts In and Answers Out](https://medium.com/@abhinav.neo/real-time-streaming-alerts-in-and-answers-out-f553ae3f0d83) | [`incident-pilot@article-09`](https://github.com/JavaToAILab/incident-pilot/tree/article-09) | Published |
 | 10 | [How AI Coding Assistants Change Senior Java Work](https://medium.com/@abhinav.neo/how-ai-coding-assistants-change-senior-java-work-550faabf8222) | — | Published |
+| 11 | [Embeddings Explained as Database Indexing](https://medium.com/@abhinav.neo/embeddings-explained-as-database-indexing-a3488d7b66d8) | [`incident-pilot@article-11`](https://github.com/JavaToAILab/incident-pilot/tree/article-11) | Published |
 
 This table is updated as each article goes live.
 
